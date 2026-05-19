@@ -1,0 +1,116 @@
+body
+{
+    background-color: orange;
+    margin: 0;
+    padding: 0;
+
+}
+.hr
+{
+    margin-top: 40px;
+    padding-left: 10px;
+   color: white;
+   display: flex;
+}
+.hf
+{
+    padding: 0;
+    margin: 0%;
+    color: white;
+    text-align: left;
+}
+.DERIV
+{
+    text-align: center;
+    padding-top: 60px;
+    font-size: 20px;
+    color: white;
+    justify-content: left;
+    align-items: center;
+}
+.GF
+{
+    text-align: center;
+}
+.df
+{
+    color: white;
+    
+}
+#ins
+{
+    background-color: blue;
+    height:400px;
+}
+.ig
+{
+    color: white;
+   font-size: 20px;
+   justify-content: space-between;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    margin-top: 12px;
+    border: 2px solid red;
+    border-radius: 20px;
+    width: 120px;
+    background-color: red;
+}
+.mu
+{
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    display: grid;
+
+}
+a:hover
+{
+    background-color: green;
+}
+.ht
+{
+    color: white;
+    text-align: center;
+}
+.bb
+{
+    text-align: center;
+}
+.zid
+{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    margin-top: 12px;
+    border: 2px solid red;
+    border-radius: 20px;
+    width: 170px;
+    align-items: center;
+    background-color: red;
+    margin-left: 40px;
+}
+.mum
+{
+    justify-content: center;
+    margin: 0;
+    display: grid;
+}
+.ds
+{
+    height: 80px;
+    width: 80px;
+}
+.gr
+{
+    background-color: white;
+    width: 300px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
